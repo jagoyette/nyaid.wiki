@@ -1,5 +1,5 @@
 # NY Aid
-A web app that provides a way for users to submit requests for aid and view requests from others seeking aid.
+A web app that provides a way for users to submit requests for aid and view requests from others seeking aid. The live production web site can be seen at https://nyaid.azurewebsites.net/
 
 ## Documentation
 We can use this project wiki for general documentation purposes. [Figma](https://www.figma.com) can be used for generating mockup screens and workflows. Here is a Figma example of the [client mockup](https://www.figma.com/file/4DAB4VuV17VTP1CRnut14M/NY-Aid?node-id=0%3A1).
