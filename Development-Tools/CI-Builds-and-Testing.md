@@ -9,3 +9,5 @@ By default, Azure DevOps will send a notification at the end of a build to the p
 ### Pipeline Artifacts
 Navigate to the Pipelines section on DevOps and choose the _nyaid-web-app_ Pipeline to view recent builds. A successful build should have published artifacts. Look in the summary section under the _Related Items_ category for a link where you can download a zip archive of the build artifacts. You can then unzip the archive and run the application directly using the executable from the archive.
 
+### Test Plans
+Test plans and test cases can be found under the _Test Plans_ section of DevOps.
