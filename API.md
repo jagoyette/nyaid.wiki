@@ -43,3 +43,17 @@ Creates a new request. The body of the post must contain the following structure
 ```
 This API will return a detailed request object that includes the requestId.
 
+#### PUT `/request/{id}`
+Update the request matching `id`. The body of the request must contain the following structure:
+```
+{
+  "name": string,
+  "location": string,
+  "phone": string,
+  "description": string,
+}
+```
+This API will return the updated request object.
+
+#### DELETE `/request/{id}`
+Delete the request matching `id`. No body is returned.
