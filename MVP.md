@@ -3,12 +3,27 @@ This page contains the minimum set of features required for the initial version 
 
 ## Features
 1. User Login
-The product depends on users who submit requests and users helping to fulfill requests. We need a way for users to be identified on the network. 
+The product depends on users who submit requests and users helping to fulfill requests. We need a way for users to be identified and trusted on the network. The application should provide authentication and require users to register for an account and login in order to use the service.
+   1. Users may register and login via the following social networks:
+       - Facebook
+   2. Users may register and login with a dedicated account.
+       - Users must provide a valid e-mail
+       - User accounts must be verified with the provided e-mail
  
 1. Submit a request
 Users must be able to submit a request for help. The request should contain at least the following:
-        - The name of the user
-        - A detailed description of the request
-        - The location for where help is needed
-        - A phone number to contact the user
- 
+   1. The name of the user
+   1. A detailed description of the request
+   1. The location for where help is needed
+   1. A phone number to contact the user
+
+1. Search for requests
+Users must be able to search for requests. They should be able to query based on location and/or request content.
+   1. A location and a radius can be provided for the query. For example, show me requests within 5 miles of my location.
+   2. A general text string can be used to query for requests containing phrases.
+
+1. Assigning requests
+When a user finds a request that they want to help with, the request should be assigned to them.
+
+1. Closing requests
+When a request for help has been satisfied, the user that created the request can close it.
