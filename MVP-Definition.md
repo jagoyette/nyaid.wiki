@@ -27,3 +27,6 @@ When a user finds a request that they want to help with, the request should be a
 
 1. Closing requests
 When a request for help has been satisfied, the user that created the request can close it.
+
+1. Update a requests
+The user that created a request should be able to change the data associated with a request.
