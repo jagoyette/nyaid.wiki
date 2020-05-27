@@ -30,57 +30,19 @@ The `NewRequestInfo` object is used when creating or updating a request
 ### API calls
 
 #### GET `/request`
-Returns an array of all request items. If successful, the returned body will be an array of [`RequestInfo`](#RequestInfo) objects.
-```
-[
-  {
-    "requestId": string,
-    "creatorUid": string,
-    "assignedUid": string,
-    "name": string,
-    "location": string,
-    "phone": string,
-    "description": string,
-  },
-  ...
-]
-```
+Returns an array of all request items. If successful, the returned body will be an array of [RequestInfo](#RequestInfo) objects.
 
-#### GET `/request/{id}`
-Returns detailed information for the request matching `id`. The returned body will have the following structure:
-```
-{
-  "requestId": string,
-  "name": string,
-  "location": string,
-  "phone": string,
-  "description": string,
-}
-```
+#### GET `/api/request/{id}`
+Returns detailed information for the request matching `id`. The returned body will be a [RequestInfo](#RequestInfo) object.
 
-#### POST `/request`
-Creates a new request. The body of the post must contain the following structure:
-```
-{
-  "name": string,
-  "location": string,
-  "phone": string,
-  "description": string,
-}
-```
-This API will return a detailed request object that includes the requestId.
 
-#### PUT `/request/{id}`
-Update the request matching `id`. The body of the request must contain the following structure:
-```
-{
-  "name": string,
-  "location": string,
-  "phone": string,
-  "description": string,
-}
-```
-This API will return the updated request object.
+#### POST `/api/request`
+Creates a new request. 
+The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the newly created [RequestInfo](#RequestInfo) objects will be returned in the response body.
 
-#### DELETE `/request/{id}`
+#### PUT `/api/request/{id}`
+Update the request matching `id`. 
+The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the newly created [RequestInfo](#RequestInfo) objects will be returned in the response body.
+
+#### DELETE `/api/request/{id}`
 Delete the request matching `id`. No body is returned.
