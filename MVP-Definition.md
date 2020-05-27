@@ -3,13 +3,12 @@ This page contains the minimum set of features required for the initial version 
 
 ## Features
 1. User Login
-The product depends on users who submit requests and users helping to fulfill requests. We need a way for users to be identified and trusted on the network. The application should provide authentication and require users to register for an account and login in order to use the service.
-   1. Users may register and login via the following social networks:
-       - Facebook
-   2. Users may register and login with a dedicated account.
-       - Users must provide a valid e-mail
-       - User accounts must be verified with the provided e-mail
- 
+The product depends on users who submit requests and users helping to fulfill requests. We need a way for users to be identified and trusted on the network. The application should provide authentication and require users to register for an account and login in order to use the service. Users may register and login via the following social networks:
+
+      - Facebook
+      - Google
+      - Microsoft
+
 1. Submit a request
 Users must be able to submit a request for help. The request should contain at least the following:
    1. The name of the user
@@ -30,3 +29,6 @@ When a request for help has been satisfied, the user that created the request ca
 
 1. Update a requests
 The user that created a request should be able to change the data associated with a request.
+
+1. Feedback
+After a _transaction_ is completed, consisting of a request for aid and a volunteer that completes the request, both the requester and the volunteer should be able to provide feedback and ratings of the other user.
