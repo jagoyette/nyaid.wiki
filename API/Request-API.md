@@ -6,6 +6,12 @@ The request API is used to manage requests for help. The endpoint for all reques
 #### GET `/api/request`
 Returns an array of all request items. If successful, the returned body will be an array of [RequestInfo](#RequestInfo) objects.
 
+This API supports the following query parameters for filtering the results prior to returning the array.
+ - `creatorUid` may be supplied with a user Uid to filter the response to contain only requests created by a user.
+ - `assignedUid` may be supplied with a user Uid to filter the response to contain only requests assigned to a user.
+
+For example, `GET /api/request?creatorUid="facebook-293817617233"` will filter the response for all requests created by a user with the Uid of `facebook-293817617233`.
+
 #### GET `/api/request/{id}`
 Returns detailed information for the request matching `id`. The returned body will be a [RequestInfo](#RequestInfo) object.
 
