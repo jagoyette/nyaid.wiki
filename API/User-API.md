@@ -1,16 +1,15 @@
 ## User API
 The user API is used to obtain information about known users. This api does not manage user accounts. Users are authenticated via social network logins and the accounts are managed by their respective social login providers. Instead, this api provides access to information about users who have already authenticated through a social login provider.
 
-The endpoint for all request API methods is `/api/user/`.
+The endpoint for all user API methods is `/api/user/`.
 
 ###API calls
 
 #### GET `/api/user`
-Returns an array of all request items. If successful, the returned body will be an array of [RequestInfo](#RequestInfo) objects.
+Returns information about the currently authenticated user. If the user has not authenticated, a response code of `401` (Unauthorized) will be returned. If successful, the returned body will be a [UserInfo](#UserInfo) object.
 
 #### GET `/api/user/all`
-Returns detailed information for the request matching `id`. The returned body will be a [RequestInfo](#RequestInfo) object.
-
+Returns an array of all known users in the system. If successful, the response will contain an array of [UserInfo](#UserInfo) objects.
 
 ###Models
 The user API uses the following model classes:
