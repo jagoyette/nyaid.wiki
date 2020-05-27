@@ -1,7 +1,27 @@
 ## Request API
 The request API is used to manage requests for help. The endpoint for the request API is `/api/request/`.
 
-### Models
+###API calls
+
+#### GET `/api/request`
+Returns an array of all request items. If successful, the returned body will be an array of [RequestInfo](#RequestInfo) objects.
+
+#### GET `/api/request/{id}`
+Returns detailed information for the request matching `id`. The returned body will be a [RequestInfo](#RequestInfo) object.
+
+
+#### POST `/api/request`
+Creates a new request. 
+The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the newly created [RequestInfo](#RequestInfo) objects will be returned in the response body.
+
+#### PUT `/api/request/{id}`
+Update the request matching `id`. 
+The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the newly created [RequestInfo](#RequestInfo) objects will be returned in the response body.
+
+#### DELETE `/api/request/{id}`
+Delete the request matching `id`. No body is returned.
+
+###Models
 The request API uses the following model classes:
 
 ####RequestInfo
@@ -26,23 +46,3 @@ The `NewRequestInfo` object is used when creating or updating a request
 | location | string | Free text describing the location where aid is needed |
 | phone | string | Phone number to contact individual in need of aid |
 | description | string | Free text description of the kind of aid that is needed |
-
-### API calls
-
-#### GET `/request`
-Returns an array of all request items. If successful, the returned body will be an array of [RequestInfo](#RequestInfo) objects.
-
-#### GET `/api/request/{id}`
-Returns detailed information for the request matching `id`. The returned body will be a [RequestInfo](#RequestInfo) object.
-
-
-#### POST `/api/request`
-Creates a new request. 
-The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the newly created [RequestInfo](#RequestInfo) objects will be returned in the response body.
-
-#### PUT `/api/request/{id}`
-Update the request matching `id`. 
-The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the newly created [RequestInfo](#RequestInfo) objects will be returned in the response body.
-
-#### DELETE `/api/request/{id}`
-Delete the request matching `id`. No body is returned.
