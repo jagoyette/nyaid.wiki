@@ -1,5 +1,5 @@
 ## Request API
-The request API is used to manage requests for help. The endpoint for the request API is `/api/request/`.
+The request API is used to manage requests for help. The endpoint for all request API methods is `/api/request/`.
 
 ###API calls
 
