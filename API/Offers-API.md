@@ -1,12 +1,26 @@
 ## Offers API
-The offers API is used to manage offers by volunteers to help with a request. All offers are associated with a single request. The offers API provides a mechanism for the creator of the request and the volunteer to exchange messages and a mechanism for the creator to accept or reject the offer. The endpoint for all offers API methods is `/api/request/:requestId/offers`.
-
+The offers API is used to manage offers by volunteers to help with a request. All offers are associated with a single request. The offers API provides a mechanism for the creator of the request and the volunteer to exchange notes and a mechanism for the creator to accept or reject the offer.
 ###API calls
 
 #### GET `/api/request/{requestId}/offers`
 Returns an array of all offers to fulfill the request identified by `requestId`. If successful, the returned body will be an array of [Offer](#Offer) objects.
 
+#### GET `/api/request/{requestId}/offers/{offerId}`
+Returns the offer identified by `offerId` as an [Offer](#Offer) object.
+
+#### POST `/api/request/{requestId}/offers`
+Creates a new offer to help. The body must contain a [NewOffer](#NewOffer) object.
+
 ###Models
+####NewOffer
+The `NewOffer` object contains information needed to create a new offer to help with a request.
+
+|Property|Type|Description|
+|--|--|--|
+| requestId | string | The unique identifier of the request associated with this offer |
+| volunteerUid | string | Uid of the user submitting the offer |
+| offerDescription | string | Text indicating how the volunteer can help |
+
 ####Offer
 The `Offer` object contains information about an offer to help with a request.
 
@@ -20,6 +34,14 @@ The `Offer` object contains information about an offer to help with a request.
 | offerDescription | string | Text indicating how the volunteer can help |
 | acceptRejectReason | string | Text indicating why the creator of the request accepted or rejected the offer |
 | notes | array | Array of [Note](#Note) objects associated with the offer |
+
+####NewNote
+The `NewNote` object contains information needed to create a new note associated with an offer.
+
+|Property|Type|Description|
+|--|--|--|
+| offerId| string | The unique identifier of the offer that this note is associated with |
+| note | string | Text string of the note to be associated with the offer |
 
 ####Note
 The `Note` object contains information about messages exchanged between the creator of a request and the volunteer submitting an offer.
