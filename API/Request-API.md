@@ -48,6 +48,7 @@ The `NewRequestInfo` object is used when creating or updating a request
 
 |Property|Type|Description|
 |--|--|--|
+| creatorUid | string | Unique Id of the user that created the request |
 | name | string | Name of the user submitting the request |
 | location | string | Free text describing the location where aid is needed |
 | phone | string | Phone number to contact individual in need of aid |
