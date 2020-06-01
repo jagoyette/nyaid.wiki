@@ -66,7 +66,7 @@ The `NewNote` object contains information needed to create a new note associated
 |Property|Type|Description|
 |--|--|--|
 | offerId| string | The unique identifier of the offer that this note is associated with |
-| note | string | Text string of the note to be associated with the offer |
+| noteText | string | Text string of the note to be associated with the offer |
 
 ####Note
 The `Note` object contains information about messages exchanged between the creator of a request and the volunteer submitting an offer.
@@ -77,6 +77,6 @@ The `Note` object contains information about messages exchanged between the crea
 | offerId| string | The unique identifier of the offer that this note is associated with |
 | authorUid | string | The unique identifier of the user that created the note |
 | created | datetime | Timestamp indicating when the note was created |
-| note | string | Text string of the note to be associated with the offer |
+| noteText | string | Text string of the note to be associated with the offer |
 
 
