@@ -13,6 +13,8 @@ This API supports the following query parameters for filtering the results prior
 
 For example, `GET /api/request?creatorUid="facebook-293817617233"` will filter the response for all requests created by a user with the Uid of `facebook-293817617233`.
 
+In another example, `GET /api/request?stateFilter=all` will return all requests no matter what state they are in.
+
 #### GET `/api/request/{id}`
 Returns detailed information for the request matching `id`. The returned body will be a [RequestInfo](#RequestInfo) object.
 
