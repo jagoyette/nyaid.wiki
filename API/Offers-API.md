@@ -1,7 +1,7 @@
 ## Offers API
 The offers API is used to manage offers by volunteers to help with a request. All offers are associated with a single request. The offers API provides a mechanism for the creator of the request and the volunteer to exchange notes and a mechanism for the creator to accept or reject the offer.
 
-### Offers API calls
+### API calls
 
 #### GET `/api/request/{requestId}/offers`
 Returns an array of all offers to fulfill the request identified by `requestId`. The returned body will be an array of [Offer](#Offer) objects.
@@ -16,8 +16,6 @@ The response will be an [Offer](#Offer) object.
 #### POST `/api/request/{requestId}/offers/{offerId}/accept`
 Changes the state of the Offer to `accepted` or `rejected`. This can only be performed by the user that created the associated request identified by `requestId`. The body must contain a [AcceptRejectOffer](#AcceptRejectOffer) object.
 The response will be an [Offer](#Offer) object.
-
-### Notes API calls
 
 #### GET `/api/request/{requestId}/offers/{offerId}/notes`
 Returns the notes associated with an offer as an array of [Note](#Note) object.
