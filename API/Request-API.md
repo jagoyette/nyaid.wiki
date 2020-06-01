@@ -9,7 +9,7 @@ Returns an array of all open request items. If successful, the returned body wil
 This API supports the following query parameters for filtering the results prior to returning the array.
  - `creatorUid` may be supplied with a user Uid to filter the response to contain only requests created by a user.
  - `assignedUid` may be supplied with a user Uid to filter the response to contain only requests assigned to a user.
- - `stateFilter` may be used to filter the response to contain only requests in the supplied state. By default, the API filters the response to include only open requests. This parameter may be set to and other state or set to `all` to return all requests.
+ - `stateFilter` may be used to filter the response to contain only requests in the supplied state. By default, the API filters the response to include only open requests. This parameter may be set to another state or set to `all` to return all requests.
 
 For example, `GET /api/request?creatorUid="facebook-293817617233"` will filter the response for all requests created by a user with the Uid of `facebook-293817617233`.
 
