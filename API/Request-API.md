@@ -38,10 +38,12 @@ The `RequestInfo` object contains information about a request for aid.
 | requestId | string | A unique identifier for the request |
 | creatorUid | string | Unique Id of the user that created the request |
 | assignedUid | string | Unique Id of the user assigned to fulfill the request |
+| state | enum | Indicates the state of the request: <br>`open` - initial state of request<br>`inProcess` - request is being fulfilled <br>`closed` - request is closed |
 | name | string | Name of the user submitting the request |
 | location | string | Free text describing the location where aid is needed |
 | phone | string | Phone number to contact individual in need of aid |
 | description | string | Free text description of the kind of aid that is needed |
+
 
 ####NewRequestInfo
 The `NewRequestInfo` object is used when creating or updating a request
