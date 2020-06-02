@@ -54,7 +54,7 @@ The `Offer` object contains information about an offer to help with a request.
 | volunteerUid | string | Uid of the user submitting the offer |
 | created | datetime | Timestamp indicating when the offer was submitted |
 | state | enum | Indicates the state of the offer: <br>`submitted` - initial state of offer <br>`accepted` - user accepted offer <br>`rejected` - user rejected offer |
-| offerDescription | string | Text indicating how the volunteer can help |
+| description | string | Text indicating how the volunteer can help |
 | acceptRejectReason | string | Text indicating why the creator of the request accepted or rejected the offer |
 | notes | array | Array of [Note](#Note) objects associated with the offer |
 
