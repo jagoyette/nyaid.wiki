@@ -33,7 +33,7 @@ The `NewOffer` object contains information needed to create a new offer to help 
 |--|--|--|
 | requestId | string | The unique identifier of the request associated with this offer |
 | volunteerUid | string | Uid of the user submitting the offer |
-| offerDescription | string | Text indicating how the volunteer can help |
+| description | string | Text indicating how the volunteer can help |
 
 ####AcceptRejectOffer
 The `AcceptRejectOffer` object contains information used to either accept or reject an offer.
