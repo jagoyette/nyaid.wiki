@@ -26,7 +26,7 @@ The response will be an [Note](#Note) object.
 
 
 ###Models
-####NewOffer
+#### NewOffer
 The `NewOffer` object contains information needed to create a new offer to help with a request.
 
 |Property|Type|Description|
@@ -35,16 +35,7 @@ The `NewOffer` object contains information needed to create a new offer to help 
 | volunteerUid | string | Uid of the user submitting the offer |
 | description | string | Text indicating how the volunteer can help |
 
-####AcceptRejectOffer
-The `AcceptRejectOffer` object contains information used to either accept or reject an offer.
-
-|Property|Type|Description|
-|--|--|--|
-| offerId | string | The unique identifier of the offer |
-| isAccepted | boolean | If true, the offer is accepted. otherwise it is rejected. |
-| acceptRejectReason | string | Text indicating why the creator of the request accepted or rejected the offer |
-
-####Offer
+#### Offer
 The `Offer` object contains information about an offer to help with a request.
 
 |Property|Type|Description|
@@ -58,7 +49,16 @@ The `Offer` object contains information about an offer to help with a request.
 | acceptRejectReason | string | Text indicating why the creator of the request accepted or rejected the offer |
 | notes | array | Array of [Note](#Note) objects associated with the offer |
 
-####NewNote
+#### AcceptRejectOffer
+The `AcceptRejectOffer` object contains information used to either accept or reject an offer.
+
+|Property|Type|Description|
+|--|--|--|
+| offerId | string | The unique identifier of the offer |
+| isAccepted | boolean | If true, the offer is accepted. otherwise it is rejected. |
+| reason | string | Text indicating why the creator of the request accepted or rejected the offer |
+
+#### NewNote
 The `NewNote` object contains information needed to create a new note associated with an offer.
 
 |Property|Type|Description|
@@ -66,7 +66,7 @@ The `NewNote` object contains information needed to create a new note associated
 | offerId| string | The unique identifier of the offer that this note is associated with |
 | noteText | string | Text string of the note to be associated with the offer |
 
-####Note
+#### Note
 The `Note` object contains information about messages exchanged between the creator of a request and the volunteer submitting an offer.
 
 |Property|Type|Description|
