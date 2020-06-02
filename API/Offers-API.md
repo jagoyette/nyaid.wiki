@@ -31,7 +31,6 @@ The `NewOffer` object contains information needed to create a new offer to help 
 
 |Property|Type|Description|
 |--|--|--|
-| requestId | string | The unique identifier of the request associated with this offer |
 | volunteerUid | string | Uid of the user submitting the offer |
 | description | string | Text indicating how the volunteer can help |
 
@@ -54,7 +53,6 @@ The `AcceptRejectOffer` object contains information used to either accept or rej
 
 |Property|Type|Description|
 |--|--|--|
-| offerId | string | The unique identifier of the offer |
 | isAccepted | boolean | If true, the offer is accepted. otherwise it is rejected. |
 | reason | string | Text indicating why the creator of the request accepted or rejected the offer |
 
