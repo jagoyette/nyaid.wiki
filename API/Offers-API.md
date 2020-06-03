@@ -1,5 +1,7 @@
 ## Offers API
-The offers API is used to manage offers by volunteers to help with a request. All offers are associated with a single request. The offers API provides a mechanism for the creator of the request and the volunteer to exchange notes and a mechanism for the creator to accept or reject the offer.
+The offers API is used to manage offers by volunteers to help with a request. The offers API provides a mechanism for the creator of the request and the volunteer to exchange notes and a mechanism for the creator to accept or reject the offer. All offers are associated with a single request (i.e., Request API, not an HTTP request). Therefore, the Offers API can be thought of as a subset of the Request API.
+
+The Offers API uses the endpoint `/api/request/{requestId}/offers` to capture the Id of the _parent_ request for the offers.
 
 ### API calls
 
