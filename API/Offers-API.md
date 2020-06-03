@@ -20,10 +20,10 @@ Changes the state of the Offer to `accepted` or `rejected`. This can only be per
 The response will be an [Offer](#Offer) object.
 
 #### GET `/api/request/{requestId}/offers/{offerId}/notes`
-Returns the notes associated with an offer as an array of [Note](#Note) object.
+Returns the notes associated with an offer as an array of [Note](#Note) objects. Note that this API call is redundant as the same information is contained in the Note property of the response from the Offer methods (GET `/api/request/{requestId}/offers/{offerId}`)
 
 #### POST `/api/request/{requestId}/offers/{offerId}/notes`
-Creates a new note associated with the offer to help. The body must contain a [NewNote](#NewNote) object.
+Creates a new note associated with the offer to help. The body must contain the text of the note as a JSON string (i.e. in quotes).
 The response will be an [Note](#Note) object.
 
 
@@ -58,13 +58,6 @@ The `AcceptRejectOffer` object contains information used to either accept or rej
 | isAccepted | boolean | If true, the offer is accepted. otherwise it is rejected. |
 | reason | string | Text indicating why the creator of the request accepted or rejected the offer |
 
-#### NewNote
-The `NewNote` object contains information needed to create a new note associated with an offer.
-
-|Property|Type|Description|
-|--|--|--|
-| offerId| string | The unique identifier of the offer that this note is associated with |
-| noteText | string | Text string of the note to be associated with the offer |
 
 #### Note
 The `Note` object contains information about messages exchanged between the creator of a request and the volunteer submitting an offer.
@@ -72,7 +65,6 @@ The `Note` object contains information about messages exchanged between the crea
 |Property|Type|Description|
 |--|--|--|
 | noteId| string | The unique identifier of this note |
-| offerId| string | The unique identifier of the offer that this note is associated with |
 | authorUid | string | The unique identifier of the user that created the note |
 | created | datetime | Timestamp indicating when the note was created |
 | noteText | string | Text string of the note to be associated with the offer |
