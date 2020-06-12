@@ -8,6 +8,9 @@ The endpoint for all user API methods is `/api/user/`.
 #### GET `/api/user`
 Returns information about the currently authenticated user. If the user has not authenticated, a response code of `401` (Unauthorized) will be returned. If successful, the returned body will be a [UserInfo](#UserInfo) object.
 
+#### GET `/api/user/{uid}`
+Returns information about the user with the given uid. If successful, the returned body will be a [UserInfo](#UserInfo) object.
+
 #### GET `/api/user/all`
 Returns an array of all known users in the system. If successful, the response will contain an array of [UserInfo](#UserInfo) objects.
 
