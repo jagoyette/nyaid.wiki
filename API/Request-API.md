@@ -25,10 +25,14 @@ The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If
 
 #### PUT `/api/request/{id}`
 Update the request matching `id`. 
-The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the newly created [RequestInfo](#RequestInfo) objects will be returned in the response body.
+The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If successful, the updated [RequestInfo](#RequestInfo) object will be returned in the response body.
 
 #### DELETE `/api/request/{id}`
 Delete the request matching `id`. No body is returned.
+
+#### POST `/api/request/{id}/close`
+Closes the request matching `id`. 
+The body of the post should be empty. If successful, the updated [RequestInfo](#RequestInfo) object will be returned in the response body.
 
 ###Models
 The request API uses the following model classes:
