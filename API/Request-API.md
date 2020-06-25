@@ -31,7 +31,7 @@ The body of the post must contain a [NewRequestInfo](#NewRequestInfo) object. If
 Delete the request matching `id`. No body is returned.
 
 #### POST `/api/request/{id}/close`
-Closes the request matching `id`. 
+Closes the request matching `id`. This will change the state of the request to `closed`.
 The body of the post should be empty. If successful, the updated [RequestInfo](#RequestInfo) object will be returned in the response body.
 
 ###Models
