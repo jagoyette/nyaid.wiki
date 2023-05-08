@@ -7,4 +7,4 @@ We can use this project wiki for general documentation purposes. [Figma](https:/
 ## Mockup
 Images and drawings can be referenced or imported into the Wiki. Below is a mockup of the home screen generated with Figma and imported here.
 
-![Home Page.png](/.attachments/Home%20Page-7c3e3aff-238a-4fa4-ad83-59bb5255f570.png)
+![Home Page.png](./ScreenShotHome.png)
